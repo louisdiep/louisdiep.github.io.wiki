@@ -40,6 +40,7 @@
 3. **Improve Design**:
    - Experiment with CSS techniques (Flexbox, Grid).
    - Try UI design trends like **Glassmorphism** or **Neumorphism**.
+   - Add animation for signature
 
 4. **Optimize Content**:
    - Add lazy loading for images.
